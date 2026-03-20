@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+.next/
+
+# Entorno
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build
+out/
+dist/
+build/
+
+# Debug
+npm-debug.log*
+
+# Vercel
+.vercel
